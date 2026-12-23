@@ -1,0 +1,802 @@
+/* Panel host button overrides */
+.island-panel-btn {
+    -natural-hpadding: 4px;
+    -minimum-hpadding: 2px;
+    padding: 0;
+    background-color: transparent;
+    border: none;
+}
+
+.island-panel-btn:hover,
+.island-panel-btn:active,
+.island-panel-btn:focus,
+.island-panel-btn:checked {
+    background-color: transparent;
+    box-shadow: none;
+}
+
+/* Compact Dynamic Island Pill */
+.island-pill {
+    background-color: #070709;
+    border: 1px solid rgba(255, 255, 255, 0.13);
+    border-radius: 999px;
+    padding: 3px 13px;
+    margin: 2px 0;
+    spacing: 7px;
+    min-height: 20px;
+    transition-duration: 160ms;
+}
+
+.island-pill:hover,
+.island-pill-expanded {
+    background-color: #0d0e12;
+    border-color: rgba(255, 255, 255, 0.24);
+}
+
+.island-pill-notch {
+    border-top-width: 0;
+    border-radius: 0 0 15px 15px;
+    margin: 0 0 2px 0;
+    padding: 3px 15px;
+}
+
+.island-pill-frosted {
+    background-color: rgba(18, 19, 24, 0.88);
+    border-color: rgba(255, 255, 255, 0.16);
+}
+
+.island-pill-playing {
+    border-color: rgba(255, 255, 255, 0.22);
+}
+
+.island-pill-notif {
+    border-color: rgba(120, 175, 255, 0.48);
+    background-color: #0b0e15;
+}
+
+.island-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 999px;
+    background-color: rgba(255, 255, 255, 0.44);
+}
+
+.island-pill-rec {
+    spacing: 4px;
+    padding: 1px 6px;
+    border-radius: 999px;
+    background-color: rgba(239, 68, 68, 0.22);
+}
+
+.island-rec-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 999px;
+    background-color: #ef4444;
+}
+
+.island-rec-label {
+    color: #f87171;
+    font-size: 0.8em;
+    font-weight: 700;
+}
+
+.island-pill-icon {
+    icon-size: 15px;
+    color: rgba(255, 255, 255, 0.90);
+}
+
+.island-pill-art-box {
+    width: 16px;
+    height: 16px;
+    border-radius: 4px;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.island-pill-art {
+    border-radius: 4px;
+}
+
+.island-pill-activity {
+    color: #f4f4f6;
+    font-size: 0.92em;
+    font-weight: 600;
+    max-width: 185px;
+}
+
+.island-pill-perf {
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 0.82em;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+}
+
+.island-pill-sep {
+    color: rgba(255, 255, 255, 0.35);
+    font-size: 0.9em;
+}
+
+.island-pill-clock {
+    color: #f5f5f7;
+    font-size: 0.92em;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+}
+
+.island-pill-timer {
+    spacing: 4px;
+    padding: 1px 6px;
+    border-radius: 999px;
+    background-color: rgba(255, 168, 52, 0.16);
+}
+
+.island-pill-timer-icon {
+    icon-size: 12px;
+    color: #ffb347;
+}
+
+.island-pill-timer-label {
+    color: #ffb347;
+    font-size: 0.86em;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+.island-pill-tokens {
+    spacing: 4px;
+    padding: 1px 7px;
+    border-radius: 999px;
+    background-color: rgba(56, 189, 248, 0.14);
+}
+
+.island-pill-token-dot {
+    width: 5px;
+    height: 5px;
+    border-radius: 999px;
+    background-color: #38bdf8;
+}
+
+.island-pill-token-label {
+    color: #7dd3fc;
+    font-size: 0.85em;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+/* Minimal Collapsible AI Token Row */
+.island-token-section {
+    spacing: 8px;
+    padding: 9px 13px;
+}
+
+.island-token-top {
+    spacing: 10px;
+}
+
+.island-token-left {
+    spacing: 8px;
+}
+
+.island-token-main {
+    color: #e0f2fe;
+    font-size: 0.90em;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+.island-token-window-tag {
+    color: rgba(125, 211, 252, 0.72);
+    font-size: 0.78em;
+    font-weight: 600;
+}
+
+.island-token-details {
+    spacing: 8px;
+    padding-top: 6px;
+    border-top-width: 1px;
+    border-top-color: rgba(255, 255, 255, 0.08);
+}
+
+.island-token-tiles {
+    spacing: 6px;
+}
+
+.island-token-meta {
+    color: rgba(255, 255, 255, 0.62);
+    font-size: 0.78em;
+    font-weight: 500;
+    font-variant-numeric: tabular-nums;
+}
+
+.island-token-actions {
+    spacing: 6px;
+}
+
+/* Equalizer Bars */
+.island-eq {
+    spacing: 2px;
+    height: 16px;
+    min-width: 14px;
+    padding: 0 2px;
+}
+
+.island-eq-compact {
+    spacing: 2px;
+    height: 13px;
+    min-width: 12px;
+}
+
+.island-eq-bar {
+    width: 2px;
+    border-radius: 99px;
+    background-color: #4ade80;
+    transition-duration: 140ms;
+}
+
+/* Expanded Floating Island Card */
+.island-card {
+    width: 386px;
+    background-color: #070709;
+    border: 1px solid rgba(255, 255, 255, 0.13);
+    border-radius: 26px;
+    box-shadow: 0 18px 46px rgba(0, 0, 0, 0.76);
+    padding: 15px 17px;
+}
+
+.island-card-notch {
+    border-top-width: 0;
+    border-radius: 0 0 26px 26px;
+}
+
+.island-frosted {
+    background-color: rgba(18, 19, 24, 0.91);
+    border-color: rgba(255, 255, 255, 0.17);
+}
+
+.island-card-inner {
+    spacing: 10px;
+}
+
+/* Header & Tabs */
+.island-header {
+    spacing: 8px;
+    padding: 0 2px;
+}
+
+.island-header-date {
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 0.87em;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+}
+
+.island-header-actions {
+    spacing: 6px;
+}
+
+.island-icon-btn {
+    width: 26px;
+    height: 26px;
+    border-radius: 999px;
+    background-color: rgba(255, 255, 255, 0.08);
+    color: rgba(255, 255, 255, 0.82);
+    transition-duration: 130ms;
+}
+
+.island-icon-btn StIcon {
+    icon-size: 13px;
+}
+
+.island-icon-btn:hover {
+    background-color: rgba(255, 255, 255, 0.18);
+    color: #ffffff;
+}
+
+.island-tabs {
+    spacing: 4px;
+    padding: 3px;
+    border-radius: 999px;
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.island-tab-btn {
+    padding: 4px 8px;
+    border-radius: 999px;
+    font-size: 0.82em;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.62);
+    transition-duration: 130ms;
+}
+
+.island-tab-btn:hover {
+    color: rgba(255, 255, 255, 0.90);
+}
+
+.island-tab-active {
+    background-color: rgba(255, 255, 255, 0.16);
+    color: #ffffff;
+}
+
+.island-page {
+    spacing: 10px;
+}
+
+/* Inner Section Surfaces */
+.island-section {
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 18px;
+    padding: 11px 13px;
+}
+
+.island-subhead {
+    spacing: 8px;
+    margin-bottom: 6px;
+}
+
+.island-subhead-title {
+    color: rgba(255, 255, 255, 0.78);
+    font-size: 0.85em;
+    font-weight: 700;
+}
+
+/* Media Card */
+.island-empty-media {
+    spacing: 10px;
+    padding: 2px 0;
+}
+
+.island-empty-icon {
+    icon-size: 16px;
+    color: rgba(255, 255, 255, 0.42);
+}
+
+.island-empty-label {
+    color: rgba(255, 255, 255, 0.50);
+    font-size: 0.92em;
+    font-weight: 500;
+}
+
+.island-active-media {
+    spacing: 9px;
+}
+
+.island-media-top {
+    spacing: 12px;
+}
+
+.island-art-wrap {
+    width: 52px;
+    height: 52px;
+    border-radius: 12px;
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.10);
+}
+
+.island-art-icon {
+    icon-size: 24px;
+    color: rgba(255, 255, 255, 0.72);
+}
+
+.island-art-cover {
+    icon-size: 52px;
+}
+
+.island-meta-col {
+    spacing: 3px;
+}
+
+.island-track-title {
+    color: #ffffff;
+    font-size: 1.0em;
+    font-weight: 700;
+}
+
+.island-track-artist {
+    color: rgba(255, 255, 255, 0.60);
+    font-size: 0.86em;
+    font-weight: 500;
+}
+
+.island-media-right {
+    spacing: 5px;
+}
+
+.island-switcher {
+    spacing: 4px;
+}
+
+.island-mini-btn {
+    width: 22px;
+    height: 22px;
+    border-radius: 999px;
+    background-color: rgba(255, 255, 255, 0.08);
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.island-mini-btn StIcon {
+    icon-size: 12px;
+}
+
+.island-mini-btn:hover {
+    background-color: rgba(255, 255, 255, 0.18);
+    color: #ffffff;
+}
+
+/* Lyrics Box */
+.island-lyrics-box {
+    spacing: 3px;
+    padding: 8px 10px;
+    border-radius: 12px;
+    background-color: rgba(255, 255, 255, 0.04);
+}
+
+.island-lyric-muted {
+    color: rgba(255, 255, 255, 0.42);
+    font-size: 0.8em;
+}
+
+.island-lyric-active {
+    color: #ffffff;
+    font-size: 0.9em;
+    font-weight: 700;
+}
+
+/* Progress Bar */
+.island-progress-wrap {
+    spacing: 2px;
+}
+
+.island-seek-slider {
+    -barlevel-height: 4px;
+    -barlevel-background-color: rgba(255, 255, 255, 0.16);
+    -barlevel-active-background-color: #ffffff;
+    -barlevel-overdrive-color: #ffffff;
+    -slider-handle-radius: 4px;
+    height: 15px;
+}
+
+.island-time-row {
+    padding: 0 2px;
+}
+
+.island-time-label {
+    color: rgba(255, 255, 255, 0.48);
+    font-size: 0.78em;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+}
+
+/* Transport Controls */
+.island-transport {
+    spacing: 16px;
+}
+
+.island-transport-btn {
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    background-color: rgba(255, 255, 255, 0.08);
+    color: rgba(255, 255, 255, 0.88);
+}
+
+.island-transport-btn StIcon {
+    icon-size: 15px;
+}
+
+.island-transport-btn:hover {
+    background-color: rgba(255, 255, 255, 0.18);
+    color: #ffffff;
+}
+
+.island-play-btn {
+    width: 38px;
+    height: 38px;
+    border-radius: 999px;
+    background-color: #ffffff;
+    color: #09090b;
+}
+
+.island-play-btn StIcon {
+    icon-size: 17px;
+}
+
+.island-play-btn:hover {
+    background-color: rgba(255, 255, 255, 0.86);
+}
+
+/* Focus Timer Row */
+.island-timer-row {
+    spacing: 10px;
+    padding: 9px 13px;
+}
+
+.island-timer-left {
+    spacing: 8px;
+}
+
+.island-timer-icon {
+    icon-size: 15px;
+    color: rgba(255, 255, 255, 0.72);
+}
+
+.island-timer-label {
+    color: rgba(255, 255, 255, 0.86);
+    font-size: 0.9em;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+}
+
+.island-timer-active {
+    color: #ffb347;
+}
+
+.island-pill-btn-group {
+    spacing: 6px;
+}
+
+.island-chip-btn {
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 0.80em;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.86);
+    background-color: rgba(255, 255, 255, 0.09);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.island-chip-btn:hover {
+    background-color: rgba(255, 255, 255, 0.20);
+    color: #ffffff;
+}
+
+.island-chip-accent {
+    background-color: rgba(255, 168, 52, 0.22);
+    border-color: rgba(255, 168, 52, 0.35);
+    color: #ffb347;
+}
+
+.island-chip-blue {
+    background-color: rgba(59, 130, 246, 0.25);
+    border-color: rgba(59, 130, 246, 0.45);
+    color: #93c5fd;
+}
+
+.island-chip-amber {
+    background-color: rgba(245, 158, 11, 0.24);
+    border-color: rgba(245, 158, 11, 0.45);
+    color: #fcd34d;
+}
+
+.island-chip-red {
+    background-color: rgba(239, 68, 68, 0.24);
+    border-color: rgba(239, 68, 68, 0.45);
+    color: #fca5a5;
+}
+
+.island-chip-on {
+    background-color: rgba(129, 140, 248, 0.24);
+    border-color: rgba(129, 140, 248, 0.45);
+    color: #c7d2fe;
+}
+
+/* Quick Controls */
+.island-quick-section {
+    spacing: 8px;
+}
+
+.island-slider-row {
+    spacing: 10px;
+}
+
+.island-slider-icon {
+    icon-size: 15px;
+    color: rgba(255, 255, 255, 0.78);
+    width: 26px;
+}
+
+.island-vol-btn {
+    width: 26px;
+    height: 26px;
+    border-radius: 999px;
+    background-color: rgba(255, 255, 255, 0.08);
+    color: rgba(255, 255, 255, 0.86);
+}
+
+.island-vol-btn StIcon {
+    icon-size: 14px;
+}
+
+.island-vol-btn:hover {
+    background-color: rgba(255, 255, 255, 0.18);
+}
+
+.island-vol-slider {
+    -barlevel-height: 4px;
+    -barlevel-background-color: rgba(255, 255, 255, 0.16);
+    -barlevel-active-background-color: #ffffff;
+    -barlevel-overdrive-color: #ffffff;
+    -slider-handle-radius: 5px;
+    height: 20px;
+}
+
+.island-action-row {
+    spacing: 6px;
+}
+
+.island-action-chip {
+    padding: 6px 8px;
+    border-radius: 12px;
+    background-color: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    color: rgba(255, 255, 255, 0.88);
+    font-size: 0.80em;
+    font-weight: 600;
+}
+
+.island-action-chip:hover {
+    background-color: rgba(255, 255, 255, 0.16);
+    color: #ffffff;
+}
+
+.island-action-chip-box {
+    spacing: 5px;
+}
+
+.island-action-chip-icon {
+    icon-size: 13px;
+}
+
+.island-action-chip-label {
+    font-size: 0.80em;
+    font-weight: 600;
+}
+
+/* Shelf, Clipboard & QR */
+.island-list-col {
+    spacing: 5px;
+}
+
+.island-list-row {
+    spacing: 6px;
+}
+
+.island-list-main-btn {
+    padding: 5px 9px;
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.06);
+}
+
+.island-list-main-btn:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+.island-list-label {
+    color: rgba(255, 255, 255, 0.88);
+    font-size: 0.83em;
+}
+
+.island-muted-hint {
+    color: rgba(255, 255, 255, 0.45);
+    font-size: 0.82em;
+    padding: 4px 2px;
+}
+
+.island-clip-scroll {
+    max-height: 148px;
+}
+
+.island-qr-panel {
+    margin-top: 8px;
+    padding: 8px;
+    border-radius: 14px;
+    background-color: rgba(255, 255, 255, 0.06);
+    spacing: 10px;
+}
+
+.island-qr-img {
+    border-radius: 8px;
+}
+
+.island-qr-meta {
+    spacing: 4px;
+}
+
+.island-qr-url {
+    color: #93c5fd;
+    font-size: 0.84em;
+    font-weight: 700;
+}
+
+.island-qr-hint {
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 0.78em;
+}
+
+/* Stats, Weather & Quick Note */
+.island-stat-row {
+    spacing: 8px;
+    margin-bottom: 6px;
+}
+
+.island-stat-tile {
+    padding: 8px 10px;
+    border-radius: 12px;
+    background-color: rgba(255, 255, 255, 0.05);
+    spacing: 2px;
+}
+
+.island-stat-key {
+    color: rgba(255, 255, 255, 0.50);
+    font-size: 0.75em;
+    font-weight: 700;
+}
+
+.island-stat-val {
+    color: #ffffff;
+    font-size: 0.92em;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+.island-weather-row {
+    spacing: 10px;
+}
+
+.island-weather-icon {
+    icon-size: 20px;
+    color: #fcd34d;
+}
+
+.island-weather-main {
+    color: #ffffff;
+    font-size: 0.92em;
+    font-weight: 700;
+}
+
+.island-weather-sub {
+    color: rgba(255, 255, 255, 0.58);
+    font-size: 0.80em;
+}
+
+.island-note-box {
+    spacing: 6px;
+}
+
+.island-note-entry {
+    background-color: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    border-radius: 12px;
+    padding: 6px 10px;
+    color: #ffffff;
+    font-size: 0.86em;
+}
+
+/* Tools & Color Picker */
+.island-capture-box,
+.island-web-box {
+    spacing: 8px;
+}
+
+.island-web-grid {
+    spacing: 6px;
+}
+
+.island-picked-row {
+    spacing: 8px;
+    padding-top: 4px;
+}
+
+.island-color-swatch {
+    width: 18px;
+    height: 18px;
+    border-radius: 6px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.island-picked-label {
+    color: rgba(255, 255, 255, 0.86);
+    font-size: 0.84em;
+    font-weight: 600;
+}

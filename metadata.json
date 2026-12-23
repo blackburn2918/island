@@ -1,0 +1,12 @@
+{
+  "uuid": "island@sam.local",
+  "name": "Island",
+  "description": "Clean, minimal Apple-style Dynamic Island & Notch for GNOME Shell with live media & synced lyrics, clipboard history, file shelf with Wi-Fi QR transfer, system monitor, capture tools, and quick controls.",
+  "shell-version": [
+    "49",
+    "50",
+    "51"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.island",
+  "version": 2
+}

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.island" path="/org/gnome/shell/extensions/island/">
+    <key name="integrate-clock" type="b">
+      <default>true</default>
+      <summary>Integrate top bar clock inside the pill</summary>
+    </key>
+    <key name="expand-on-hover" type="b">
+      <default>true</default>
+      <summary>Expand the Dynamic Island automatically on hover</summary>
+    </key>
+    <key name="show-notifications" type="b">
+      <default>true</default>
+      <summary>Peek incoming notifications inside the Dynamic Island pill</summary>
+    </key>
+    <key name="show-visualizer" type="b">
+      <default>true</default>
+      <summary>Show animated equalizer bars during media playback</summary>
+    </key>
+    <key name="notch-mode" type="s">
+      <default>'pill'</default>
+      <summary>Display shape: pill (floating Dynamic Island) or notch (flush MacBook notch)</summary>
+    </key>
+    <key name="pill-style" type="s">
+      <default>'oled'</default>
+      <summary>Surface style: oled or frosted</summary>
+    </key>
+    <key name="hide-in-fullscreen" type="b">
+      <default>false</default>
+      <summary>Auto-hide the pill when a fullscreen window is active</summary>
+    </key>
+    <key name="perf-in-pill" type="b">
+      <default>false</default>
+      <summary>Show slim live CPU/GPU/RAM stats inside the top pill</summary>
+    </key>
+    <key name="show-tokens-in-pill" type="b">
+      <default>true</default>
+      <summary>Show minimal live Antigravity token counter inside the top pill</summary>
+    </key>
+    <key name="tokens-pill-mode" type="s">
+      <default>'5h'</default>
+      <summary>Window shown in top pill token counter: 5h, today, or all</summary>
+    </key>
+    <key name="token-dashboard-script" type="s">
+      <default>''</default>
+      <summary>Path of an optional Python token dashboard server; the Dashboard button is hidden when blank</summary>
+    </key>
+    <key name="weather-city" type="s">
+      <default>''</default>
+      <summary>Optional city name for weather widget (blank for auto-detect)</summary>
+    </key>
+    <key name="quick-notes" type="s">
+      <default>''</default>
+      <summary>Saved quick note / reminder text</summary>
+    </key>
+    <key name="web-apps" type="s">
+      <default>'[{"name":"YouTube","url":"https://www.youtube.com"},{"name":"GitHub","url":"https://github.com"},{"name":"ChatGPT","url":"https://chatgpt.com"},{"name":"Gmail","url":"https://mail.google.com"}]'</default>
+      <summary>JSON list of quick web shortcuts</summary>
+    </key>
+    <key name="toggle-island-shortcut" type="as">
+      <default>['&lt;Super&gt;i']</default>
+      <summary>Shortcut to toggle the Dynamic Island card</summary>
+    </key>
+    <key name="mute-mic-shortcut" type="as">
+      <default>['&lt;Super&gt;&lt;Alt&gt;m']</default>
+      <summary>Global shortcut to toggle microphone mute</summary>
+    </key>
+  </schema>
+</schemalist>
